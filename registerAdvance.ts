@@ -1,4 +1,4 @@
 import { instance as advanceRegistryInstance } from '@civ-clone/core-science/AdvanceRegistry';
-import Religion from './Religion';
+import ReligionAdvance from './ReligionAdvance';
 
-advanceRegistryInstance.register(Religion);
+advanceRegistryInstance.register(ReligionAdvance);
